@@ -40,4 +40,28 @@ export const certificates: CertificateRecord[] = [
     issuedDate: '4 July 2026',
     issuedBy: 'Vasudev AI',
   },
+  {
+    id: 'VAI-INT-265SV23P',
+    name: 'Chandan Raj',
+    email: 'chandangne@gmail.com',
+    phone: '', // Not provided
+    program: 'Vasudev AI Internship',
+    role: 'AI/ML Intern',
+    duration: '1 Month',
+    joinedDate: '22 June 2026',
+    issuedDate: '30 November 2026',
+    issuedBy: 'Vasudev AI',
+  },
+  {
+    id: 'VAI-INT-26TCQ55C',
+    name: 'Dipak Kumar',
+    email: 'dipak72529@gmail.com',
+    phone: '', // Not provided
+    program: 'Vasudev AI Internship',
+    role: 'AI/ML Intern',
+    duration: '1 Month',
+    joinedDate: '22 June 2026',
+    issuedDate: '30 November 2026',
+    issuedBy: 'Vasudev AI',
+  },
 ];

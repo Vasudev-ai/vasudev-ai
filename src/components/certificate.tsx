@@ -56,7 +56,7 @@ const Certificate = React.forwardRef<HTMLDivElement, { record: CertificateRecord
               alt="Vasudev AI logo"
               width={72}
               height={72}
-              className="absolute left-0 rounded-full"
+              className="absolute left-0"
               style={{ mixBlendMode: 'screen' }}
             />
             <div className="text-center">
